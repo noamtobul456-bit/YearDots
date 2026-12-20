@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Year Dots</string>
+    <string name="widget_description">Every day of the year as a dot</string>
+</resources>
